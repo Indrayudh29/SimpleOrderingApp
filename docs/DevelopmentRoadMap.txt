@@ -1,0 +1,25 @@
+Module 0 — Solution & Project Setup
+             ↓
+Module 1 — Authentication & User Profile
+             ↓
+Module 2 — Admin Category Management
+             ↓
+Module 3 — Admin Product Management
+             ↓
+Module 4 — Customer Product Browsing
+             ↓
+Module 5 — Shopping Cart
+             ↓
+Module 6 — Checkout
+             ↓
+Module 7 — Order Placement & Inventory
+             ↓
+Module 8 — Customer Orders
+             ↓
+Module 9 — Admin Order Management
+             ↓
+Module 10 — Integration Testing / Polish
+             ↓
+Module 11 — GitHub Actions CI/CD
+             ↓
+Module 12 — Azure Deployment
